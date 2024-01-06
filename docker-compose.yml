@@ -7,9 +7,10 @@ services:
     volumes:
       - "./qdrant_data:/qdrant/storage:z"
   neko-image-gallery:
-    build:
-      context: .
-      dockerfile: Dockerfile
+    # Uncomment this section to build image from source code
+    #    build:
+    #      context: .
+    #      dockerfile: Dockerfile
     image: edgeneko/neko-image-gallery:latest
     ports:
       - "127.0.0.1:8000:8000"
